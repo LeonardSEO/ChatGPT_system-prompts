@@ -1,5 +1,5 @@
 # ChatGPT_system-prompts
-[![GitHub License](https://img.shields.io/github/license/LeonardSEO/ChatGPT_system-prompts)](https://github.com/LeonardSEO/ChatGPT_system-prompts/blob/main/LICENSE)
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red)](https://github.com/LeonardSEO/ChatGPT_system-prompts/blob/main/LICENSE)
 
 <a href="https://www.linkedin.com/in/leonard-van-hemert/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn" style="width: 20px; height: 20px;"/></a>
 
